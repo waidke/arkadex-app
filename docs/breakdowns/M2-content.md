@@ -66,9 +66,9 @@ graph TD
 
 | Phase | Persona | Input | Output | DoD |
 | :--- | :--- | :--- | :--- | :--- |
-| **0. Scope** | PM | KR4 criteria | Operationalization: 30 cards/set sample, Error categories | Audit strategy defined & sampling locked |
-| **A. Execute** | QA | Sample list, Ground truth | Error log, Category distribution | Audit complete; all 60 cards verified |
-| **B. Verify+Doc** | Tech Writer | Error log | `docs/audits/kr4_audit_M2.md`, Sign-off | Final report archived; Error rate ≤ Threshold |
+| **✅ 0. Scope** | PM | KR4 criteria | Operationalization: 30 cards/set sample, Error categories | Audit strategy defined & sampling locked |
+| **✅ A. Execute** | QA | Sample list, Ground truth | Error log, Category distribution | Audit complete; all 60 cards verified |
+| **✅ B. Verify+Doc** | Tech Writer | Error log | `docs/audits/kr4_audit_M2.md`, Sign-off | Final report archived; Error rate ≤ Threshold |
 
 **Start:** T+2d | **End:** T+3d
 
