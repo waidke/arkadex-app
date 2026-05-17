@@ -67,6 +67,7 @@ export const CardModal: React.FC<CardModalProps> = ({ card, isOpen, isOwned, onC
                       src={card.image_url}
                       alt={card.name}
                       fill
+                      sizes="(max-width: 768px) 90vw, 350px"
                       className="object-contain"
                       priority
                       onError={() => setImgError(true)}

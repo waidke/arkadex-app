@@ -81,8 +81,8 @@ graph TD
 
 | Phase | Persona | Input | Output | DoD |
 | :--- | :--- | :--- | :--- | :--- |
-| **0. Scope+Execute** | DevSecOps | Provider access | Bucket/CDN configured, CORS, Signed URLs | Storage path convention locked (/cards/{set}/{id}) |
-| **A. Integration** | SA+Dev | CDN config, T2.1 records | `<Image>` component, Backfilled URLs | Optimized images loading on staging |
+| **✅ 0. Scope+Execute** | DevSecOps | Provider access | Bucket/CDN configured, CORS, Signed URLs | Storage path convention locked (/cards/{set}/{id}) |
+| **✅ A. Integration** | SA+Dev | CDN config, T2.1 records | `<Image>` component, Backfilled URLs | Optimized images loading on staging |
 | **B. Verify+Doc** | QA | Staging build | Lighthouse report (LCP < 2.5s), Updated runbook | Performance budget met; Ops docs updated |
 
 **Start:** T+0 | **End:** T+2d
