@@ -13,9 +13,9 @@
 > **Current Focus**
 > - **Active Milestone**: M2 — Content
 > - **Current Phase**: Phase 1 — Personal Alpha
-> - **Phase Progress**: T2.1 & T2.2 done; T2.3 Phase A done (CardModal fix + DB 198 anomalies fixed + pipeline verified)
+> - **Phase Progress**: T2.1 & T2.2 done; T2.3 done (Phase 0+A+B all ✅ — LCP Mobile 2.21s, Desktop 1.74s)
 > - **Blockers**: None
-> - **Next Action**: T2.3 Phase B — QA Lighthouse test (LCP < 2.5s) + staging verification
+> - **Next Action**: T2.4 Phase 0 — Scope regression test (happy path + 3 edge cases for ingestion pipeline)
 > - **Last Updated**: 2026-05-17
 
 ## Status Legend
@@ -108,7 +108,7 @@ ArkaDex follows a **Multi-Track Solo Development** pattern, transitioning from a
 | :--- | :--- | :--- | :--- |
 | **T2.1** | Content | Bulk upload 2 recent IDN expansions | 🟢 |
 | **T2.2** | Quality | Manual data audit (KR4 validation) | 🟢 |
-| **T2.3** | Content | Setup optimized image storage/CDN | 🟡 |
+| **T2.3** | Content | Setup optimized image storage/CDN | 🟢 |
 | **T2.4** | Quality | Regression test for ingestion workflow | ⚪ |
 
 **Estimated: 6–8 Days** (Refined with parallel paths)
