@@ -38,7 +38,9 @@ jobs:
   e2e-test:
     name: E2E Playwright Test
     runs-on: ubuntu-latest
-    if: github.event_name == 'deployment_status' && github.event.deployment_status.state == 'success'
+    if: |
+      (github.event_name == 'deployment_status' && github.event.deployment_status.state == 'success') ||
+      (github.event_name == 'push' && github.ref == 'refs/heads/master')
     steps:
       - name: Checkout Code
         uses: actions/checkout@v4
