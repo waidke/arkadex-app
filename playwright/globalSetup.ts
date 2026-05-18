@@ -107,8 +107,12 @@ async function globalSetup(config: FullConfig) {
     }
 
     console.log(`[globalSetup] Verification passed! URL: ${currentUrl}`);
-  } catch (err: any) {
-    console.error(`[globalSetup] Error occurred during globalSetup verification:`, err);
+  } catch (err: unknown) {
+    if (err instanceof Error) {
+      console.error(`[globalSetup] Error occurred during globalSetup verification:`, err.message);
+    } else {
+      console.error(`[globalSetup] Error occurred during globalSetup verification:`, err);
+    }
     throw err;
   } finally {
     await browser.close();
